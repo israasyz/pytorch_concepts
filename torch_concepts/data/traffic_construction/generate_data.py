@@ -502,7 +502,7 @@ def create_sample(in_multi, as_arrays=None, seed=None):
 
     if seed is not None:
         new_seed = seed + idx
-        random.seed(new_seed)
+        random.seed(int(new_seed))
         np.random.seed(new_seed)
 
     # And filter the cars
